@@ -1,0 +1,36 @@
+.about-page{
+    padding:70px;
+    text-align:center;
+}
+
+.about-page h1{
+    font-size:45px;
+    margin-bottom:25px;
+}
+
+.about-page p{
+    font-size:18px;
+    line-height:30px;
+    color:#555;
+    max-width:800px;
+    margin:15px auto;
+}
+
+.about-box{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:50px;
+}
+
+.about-box div{
+    padding:30px;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    border-radius:10px;
+}
+
+.about-box h3{
+    color:#ff4d6d;
+    margin-bottom:15px;
+}

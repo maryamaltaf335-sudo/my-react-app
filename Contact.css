@@ -1,0 +1,44 @@
+.contact-page{
+    padding:70px;
+    text-align:center;
+}
+
+.contact-page h1{
+    font-size:45px;
+    margin-bottom:40px;
+}
+
+.contact-page form{
+    max-width:600px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact-page input,
+.contact-page textarea{
+    padding:15px;
+    font-size:16px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.contact-page textarea{
+    height:150px;
+}
+
+.contact-page button{
+    padding:15px;
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:8px;
+    font-size:18px;
+}
+
+.contact-info{
+    margin-top:40px;
+    font-size:18px;
+}
